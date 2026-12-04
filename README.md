@@ -46,3 +46,13 @@ Il s'agit d'un démonstrateur utilisant des données fictives, sans connexion au
 **Christa MBOUMBA KONDO**  
 Énergie · Environnement · RSE · Management de l'énergie et données multisites  
 [Profil GitHub](https://github.com/Christa-Mboumba)
+
+## Energy Data Lab — trois projets SQL, Python et Power BI
+
+[Explorer le portfolio de tableaux de bord](https://christa-mboumba.github.io/bati-energy-by-christa/portfolio-data/) · [Code et méthodologie](portfolio-data/README.md)
+
+- Budget énergétique multisite et émissions de GES.
+- Arbitrage CAPEX, économies et décarbonation.
+- Maintenance CVC, OPEX et performance opérationnelle.
+
+Études de cas fictives avec conception assistée par IA, données synthétiques, pipeline SQLite et sources Power BI à générer. Les facteurs d’émission sont des hypothèses à valider.
