@@ -55,4 +55,4 @@ Il s'agit d'un démonstrateur utilisant des données fictives, sans connexion au
 - Arbitrage CAPEX, économies et décarbonation.
 - Maintenance CVC, OPEX et performance opérationnelle.
 
-Études de cas fictives avec conception assistée par IA, données synthétiques, pipeline SQLite et sources Power BI à générer. Les facteurs d’émission sont des hypothèses à valider.
+Études de cas fictives avec conception assistée par IA, données synthétiques, pipeline SQLite et sources Power BI versionnées, à ouvrir et valider dans Desktop. Les facteurs d’émission sont des hypothèses à valider.
