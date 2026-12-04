@@ -47,12 +47,13 @@ Il s'agit d'un démonstrateur utilisant des données fictives, sans connexion au
 Énergie · Environnement · RSE · Management de l'énergie et données multisites  
 [Profil GitHub](https://github.com/Christa-Mboumba)
 
-## Energy Data Lab — trois projets SQL, Python et Power BI
+## Portfolio — projets indépendants
 
-[Explorer le portfolio de tableaux de bord](https://christa-mboumba.github.io/bati-energy-by-christa/portfolio-data/) · [Code et méthodologie](portfolio-data/README.md)
+| Projet | Application | Code source |
+|---|---|---|
+| Energy Finance Dashboard | [Ouvrir](https://christa-mboumba.github.io/energy-finance-dashboard/) | [GitHub](https://github.com/Christa-Mboumba/energy-finance-dashboard) |
+| Capex Carbon Investment | [Ouvrir](https://christa-mboumba.github.io/capex-carbon-investment/) | [GitHub](https://github.com/Christa-Mboumba/capex-carbon-investment) |
+| CVC Maintenance Analytics | [Ouvrir](https://christa-mboumba.github.io/cvc-maintenance-analytics/) | [GitHub](https://github.com/Christa-Mboumba/cvc-maintenance-analytics) |
+| Carbon Calculator | [Ouvrir](https://christa-mboumba.github.io/carbon-calculator-by-christa/) | [GitHub](https://github.com/Christa-Mboumba/carbon-calculator-by-christa) |
 
-- Budget énergétique multisite et émissions de GES.
-- Arbitrage CAPEX, économies et décarbonation.
-- Maintenance CVC, OPEX et performance opérationnelle.
-
-Études de cas fictives avec conception assistée par IA, données synthétiques, pipeline SQLite et sources Power BI versionnées, à ouvrir et valider dans Desktop. Les facteurs d’émission sont des hypothèses à valider.
+Études de cas fictives, réalisées avec assistance IA ; facteurs d’émission illustratifs. Les sources Power BI restent à valider dans Desktop. Les anciens liens redirigent vers les applications indépendantes. [Archives de migration](https://github.com/Christa-Mboumba/bati-energy-by-christa/tree/archive-energy-data-lab).
