@@ -3,32 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bâti Energy by Christa — Répertoire réglementaire</title>
-<meta name="description" content="Maquette du répertoire des textes officiels de la performance énergétique et environnementale des bâtiments.">
+<title>Bâti Energy by Christa — Veille réglementaire & performance énergétique</title>
+<meta name="description" content="Veille réglementaire française et européenne, échéances et plans d’action pour les professionnels de l’énergie et du bâtiment.">
 <link rel="icon" type="image/png" href="brand-mark.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="veille.css">
 <script defer src="data.js"></script>
 <script defer src="editorial.js"></script>
 <script defer src="careers.js"></script>
 <script defer src="app.js"></script>
+<script defer src="veille.js"></script>
 </head>
 <body>
-<header><div class="wrap top"><a href="./" class="brand"><img src="brand-mark.png" alt="" width="49" height="49"><span class="brand-name">Bâti Energy <small>by Christa</small></span></a><nav class="site-nav" aria-label="Navigation principale"><a href="#articles">Articles</a><a href="#textes">Répertoire</a><a href="#cee">Fiches CEE</a><a href="#outils">Outils</a><a href="agenda-impact-2027/">Agenda RSE 2027</a><a href="#metiers">Métiers</a><a href="#contact">Nous contacter</a></nav></div></header>
+<header class="be-header"><div class="wrap top"><a href="#veille" class="brand"><img src="brand-mark.png" alt="" width="44" height="44"><span class="brand-name">Bâti Energy <small>by Christa</small></span></a><nav class="site-nav" aria-label="Navigation principale"><a href="#veille" data-panel-link="veille">Veille réglementaire</a><a href="#textes" data-panel-link="textes">Textes officiels</a><a href="#articles" data-panel-link="articles">Guides</a><a href="#cee" data-panel-link="cee">CEE</a><a href="#outils" data-panel-link="outils">Pilotage</a><a href="#metiers" data-panel-link="metiers">Métiers</a><a href="agenda-impact-2027/">Agenda RSE ↗</a></nav></div></header>
 <main>
-<section class="hero">
-<div class="wrap hero-grid">
-<div><p class="eyebrow">PERFORMANCE ÉNERGÉTIQUE DU BÂTIMENT</p><h1>Bâti Energy <em>by Christa</em></h1>
-<p class="intro">Quel texte s’applique à votre bâtiment ? Comment suivre les consommations après les travaux ? Des articles sourcés pour passer de la réglementation à l’exploitation.</p>
-<a class="primary" href="#articles">Lire les articles ↓</a></div>
-<div class="hero-index"><p>Par où commencer ?</p><a href="#article-1">Je loue ou je vends un bien <span>↗</span></a><a href="#article-2">J’exploite un bâtiment tertiaire <span>↗</span></a><a href="#article-4">Je mets en place l’ISO 50001 <span>↗</span></a></div>
-</div></section>
-<section class="wrap editorial"><h2>Agenda Impact 2027</h2><p>Un calendrier interactif de plus de 200 événements, dates de sensibilisation et idées d’actions pour piloter la RSE, l’énergie et le développement durable tout au long de l’année.</p><p><a class="primary" href="agenda-impact-2027/">Explorer le calendrier 2027 ↗</a></p></section><section id="articles" class="wrap editorial" aria-labelledby="article-title">
-<h2 id="article-title">Articles et retours de terrain</h2>
+<div data-panel="veille" id="veille">
+<section class="be-hero"><div class="wrap be-hero-grid"><div><p class="be-kicker"><span class="be-dot"></span> FRANCE & UNION EUROPÉENNE · VEILLE AU 11 DÉCEMBRE 2026</p><h1>Comprendre la réglementation.<br><em>Passer à l’action.</em></h1><p class="be-lead">Une veille indépendante conçue pour les professionnels de l’énergie, du bâtiment et de l’environnement. Identifiez les changements, leurs échéances et les actions à mettre en œuvre sur votre patrimoine.</p><div class="be-buttons"><a class="be-primary" href="#actualites">Explorer les fiches ↓</a><a class="be-secondary" href="#echeances">Voir les échéances 2027</a></div></div><aside class="be-feature"><span class="be-kicker">À RETENIR · JANVIER 2027</span><h2>Anticiper les nouvelles exigences CVC.</h2><p>Chauffage, refroidissement, eau chaude sanitaire et restrictions sur certains fluides : deux dossiers à examiner avant vos prochains investissements.</p><a href="#fiche-cvc">Lire le dossier CVC →</a><a href="#fiche-fgas-2027">Lire le dossier F-Gas →</a></aside></div></section>
+<div class="wrap be-metrics"><div><strong id="ve-total">25</strong><span>fiches de veille</span></div><div><strong id="ve-themes">10</strong><span>domaines réglementaires</span></div><div><strong id="ve-deadlines">—</strong><span>jalons à anticiper</span></div><div><strong>11.12.26</strong><span>date de revue</span></div></div>
+<section class="wrap be-section" id="echeances"><div class="be-section-head"><div><p class="be-kicker">01 / PLANIFIER</p><h2>Les prochaines échéances</h2><p>Préparez vos budgets, consultations et preuves de conformité avant les dates clés. Les jalons européens ne valent pas automatiquement obligation nationale.</p></div></div><div id="ve-timeline" class="be-timeline"></div></section>
+<section class="wrap be-section" id="actualites"><div class="be-section-head"><div><p class="be-kicker">02 / COMPRENDRE</p><h2>La veille, sujet par sujet</h2><p>Chaque fiche présente le changement, les acteurs concernés, une action concrète et un indicateur de suivi. Les dates correspondent aux jalons indiqués, pas toujours à la publication.</p></div><button id="ve-export" class="be-outline" type="button">Exporter le plan d’action CSV</button></div><div class="be-legend"><span class="be-status en-vigueur">En vigueur</span><span class="be-status a-venir">À venir</span><span class="be-status a-transposer-suivre">À transposer / suivre</span><span class="be-status recurrent">Récurrent</span><span class="be-status reference">Référence</span></div><div class="be-filter"><div><label for="ve-search">Rechercher</label><input id="ve-search" type="search" placeholder="BACS, CEE, DPE, ISO 50001…"></div><div><label for="ve-theme">Domaine</label><select id="ve-theme"><option value="">Tous les domaines</option></select></div><div><label for="ve-status">Statut</label><select id="ve-status"><option value="">Tous les statuts</option></select></div><div><label for="ve-order">Trier par</label><select id="ve-order"><option value="recent">Jalons récents et futurs</option><option value="upcoming">Échéances à venir</option><option value="theme">Domaine</option></select></div></div><div class="be-resultline"><p id="ve-count" role="status"></p><span><input type="checkbox" id="ve-selected"><label for="ve-selected">Mon plan d’action uniquement</label></span><button type="button" class="be-link" id="ve-reset">Réinitialiser</button></div><div class="be-cards" id="ve-cards"></div><noscript>Activez JavaScript pour consulter les fiches. Le répertoire des textes et les guides restent accessibles via la navigation.</noscript></section>
+<section class="wrap be-section"><p class="be-kicker">03 / APPROFONDIR</p><h2>Les ressources pour agir</h2><div class="be-resource-grid"><a href="#textes"><span>01 · TEXTES</span><strong>Répertoire réglementaire</strong><p>Rechercher les articles et textes officiels.</p>→</a><a href="#articles"><span>02 · GUIDES</span><strong>Comprendre et appliquer</strong><p>Analyses, méthodologies et retours de terrain.</p>→</a><a href="#cee"><span>03 · FINANCEMENT</span><strong>Fiches CEE</strong><p>Préparer et sécuriser les dossiers de travaux.</p>→</a><a href="#outils"><span>04 · EXPLOITATION</span><strong>Pilotage & outils</strong><p>Comparer les outils et suivre la performance.</p>→</a><a href="#metiers"><span>05 · CARRIÈRES</span><strong>Métiers de l’énergie</strong><p>Explorer les missions et les formations.</p>→</a><a href="agenda-impact-2027/"><span>06 · RSE</span><strong>Agenda Impact 2027</strong><p>Plus de 200 dates et idées d’engagement.</p>↗</a></div></section>
+<section class="wrap be-method"><h2>Une veille sourcée et opérationnelle</h2><p>Les fiches distinguent les textes applicables, les échéances futures, les références utiles et les sujets européens nécessitant une vérification nationale. Les indicateurs et actions sont des propositions de pilotage, non des obligations en eux-mêmes. La couverture est sélective et non exhaustive. Les sources officielles priment toujours ; vérifiez leur version et votre situation avant une décision. Les sélections du plan d’action restent dans votre navigateur.</p><p><a href="https://www.legifrance.gouv.fr/">Légifrance ↗</a> · <a href="https://eur-lex.europa.eu/">EUR-Lex ↗</a> · <a href="https://www.ecologie.gouv.fr/">Ministère ↗</a> · <a href="https://operat.ademe.fr/">OPERAT ↗</a></p></section></div><section data-panel="articles" id="articles" class="wrap editorial" aria-labelledby="article-title">
+<h2 id="article-title">Guides et retours de terrain</h2><p>Des introductions et des méthodes pour comprendre les obligations, mettre en place des indicateurs et organiser l’exploitation.</p>
 <div class="editorial-tabs" id="article-filters" aria-label="Filtrer les articles"></div>
 <div class="editorial-grid" id="article-cards"></div>
 </section>
 <dialog id="reader" aria-labelledby="reader-title"><form method="dialog"><button aria-label="Fermer l’article">Fermer ×</button></form><div id="reader-body"></div></dialog>
-<div class="wrap directory" id="textes"><h2>Répertoire des textes officiels</h2><p>Inventaire en cours · France et Union européenne</p></div>
+<div data-panel="textes"><div class="wrap directory" id="textes"><h2>Répertoire des textes officiels</h2><p>Textes de référence · France et Union européenne. Pour les évolutions récentes, consultez la veille.</p></div>
 <div class="wrap workspace">
 <aside><h2>Par situation</h2><nav id="situations" aria-label="Situations"></nav><details class="coverage"><summary>Couverture à compléter</summary><ul id="gaps"></ul></details></aside>
 <section aria-labelledby="results-title">
@@ -43,9 +44,9 @@
 <div id="results"></div>
 </section>
 </div>
-<section id="cee" class="wrap editorial careers" aria-labelledby="cee-title">
-<h2 id="cee-title">Fiches CEE actives</h2>
-<p>Retrouvez les opérations standardisées d’économies d’énergie et les conditions à vérifier avant d’engager les travaux. Exemples consultés le 18 novembre 2026.</p>
+</div><section data-panel="cee" id="cee" class="wrap editorial careers" aria-labelledby="cee-title">
+<h2 id="cee-title">Comprendre et sécuriser les CEE</h2>
+<p>Retrouvez les opérations standardisées d’économies d’énergie et les conditions à vérifier avant d’engager les travaux. Exemples historiques consultés le 18 novembre 2026 : vérifier impérativement les versions et suppressions dans la veille et le catalogue officiel.</p>
 <p><a class="primary" href="https://www.ecologie.gouv.fr/politiques-publiques/operations-standardisees-deconomies-denergie">Consulter le catalogue officiel ↗</a></p>
 <h3>Comment accéder aux fiches et préparer son dossier</h3>
 <ol><li>Identifier le secteur et les travaux. Dans le catalogue ministériel, cherchez le code de l’opération et ouvrez la fiche ainsi que le cadre A correspondant.</li>
@@ -61,7 +62,7 @@
 <li><a href="https://mesaides.france-renov.gouv.fr/aides/cee">France Rénov’ · aide CEE pour les logements ↗</a></li>
 <li><a href="https://agirpourlatransition.ademe.fr/entreprises/aides-financieres">ADEME · aides financières aux entreprises ↗</a></li></ul>
 </section>
-<section id="outils" class="wrap editorial careers" aria-labelledby="tools-title">
+<section data-panel="outils" id="outils" class="wrap editorial careers" aria-labelledby="tools-title">
 <h2 id="tools-title">Outils de management de l’énergie</h2><p class="career-note">Les chiffres ci-dessous donnent un ordre de grandeur, d’après les éditeurs. Sites, clients, organisations et surfaces désignent des périmètres différents. Les sources consultées ne permettent pas d’établir des parts de marché comparables.</p>
 <div class="editorial-grid"><article><span class="theme">Immobilier multisite</span><h3>Deepki</h3><p>Collecte des données, courbes de charge, reporting et gestion de la durabilité à l’échelle d’un portefeuille.</p><p><strong>Plus de 600 clients dans plus de 90 pays, selon Deepki.</strong></p><a href="https://www.deepki.com/fr/clients/">Source éditeur ↗</a></article>
 <article><span class="theme">Entreprises et collectivités</span><h3>Datanumia · iBoard</h3><p>Suivi multisite et multifluide. Le prestataire propose aussi de l’instrumentation et des services de management de l’énergie.</p><p><strong>Plus de 70 000 clients professionnels et 120 millions de m² sous hypervision pour l’offre entreprises et collectivités, selon Datanumia.</strong></p><a href="https://www.datanumia.com/fr/entreprises-et-collectivites">Source éditeur ↗</a></article>
@@ -75,18 +76,18 @@
 <p><strong>Cas terrain.</strong> Pierre &amp; Vacances-Center Parcs utilise Deepki pour automatiser le suivi de l’eau et de l’énergie. L’éditeur indique plus de 6 700 compteurs dans son étude de cas. <a href="https://www.deepki.com/fr/customers/pierre-vacances-center-parcs-optimise-le-pilotage-energetique-de-ses-batiments-grace-a-deepki/">Lire le retour d’expérience ↗</a></p>
 <p><a href="https://www.ecologie.gouv.fr/politiques-publiques/eco-energie-tertiaire-eet">Éco Énergie Tertiaire et OPERAT · ministère ↗</a> · <a href="https://www.leadersleague.com/en/rankings/energie-and-environnement-simulation-bilan-et-gestion-editeur-de-logiciels-france-2025">Panorama français des éditeurs · Leaders League 2025 ↗</a></p>
 </section>
-<section id="metiers" class="wrap editorial careers" aria-labelledby="career-title">
+<section data-panel="metiers" id="metiers" class="wrap editorial careers" aria-labelledby="career-title">
 <h2 id="career-title">Les métiers de la performance énergétique</h2>
 <p>Du chantier à la direction technique. Explorez les missions, les formations et les rémunérations observées en France.</p>
 <p class="career-note">Repères bruts consultés en novembre 2026. Onisep indique des salaires de début de carrière. Apec publie des statistiques par famille et, comme France Travail, des offres individuelles dont les montants correspondent à un poste précis. Dans le public, le traitement indiciaire dépend du grade et de l’échelon. Les primes s’ajoutent selon la situation.</p>
 <div class="editorial-tabs" id="career-filters" aria-label="Filtrer les métiers"></div>
 <div class="editorial-grid" id="career-cards"></div>
 </section>
-<section id="contact" class="wrap contact" aria-labelledby="contact-title">
+<section data-panel="contact" id="contact" class="wrap contact" aria-labelledby="contact-title">
 <div><h2 id="contact-title">Nous contacter</h2><p>Une question sur un article, une référence à corriger ou un projet à partager ? Écrivez à Christa.</p><a id="email-link" class="primary" hidden>Écrire à Christa ↗</a><p id="email-status">Adresse de contact en attente.</p></div>
 <details><summary>Aperçu du message</summary><p id="email-subject"></p><pre id="email-body"></pre></details>
 </section>
 </main>
-<footer><div class="wrap">Bâti Energy by Christa · <a href="https://app.notion.com/p/41c28054d79c813cb180ed135a1b7a17?pvs=204">Répertoire Notion ↗</a></div></footer>
+<footer><div class="wrap be-footer"><span>Bâti Energy by Christa · Veille indépendante</span><span><a href="#contact" data-panel-link="contact">Contact</a> · <a href="https://app.notion.com/p/41c28054d79c813cb180ed135a1b7a17?pvs=204">Répertoire Notion ↗</a> · <a href="https://github.com/Christa-Mboumba/bati-energy-by-christa">GitHub ↗</a></span></div></footer>
 </body>
 </html>
