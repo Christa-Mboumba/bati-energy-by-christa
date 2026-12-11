@@ -47,6 +47,12 @@ Il s'agit d'un démonstrateur utilisant des données fictives, sans connexion au
 Énergie · Environnement · RSE · Management de l'énergie et données multisites  
 [Profil GitHub](https://github.com/Christa-Mboumba)
 
+## Agenda Impact 2027 — nouveau projet
+
+[Ouvrir le calendrier interactif](https://christa-mboumba.github.io/bati-energy-by-christa/agenda-impact-2027/) · [Code source](agenda-impact-2027/index.html)
+
+Calendrier de veille RSE, énergie et santé : 221 repères, événements et idées d’action, filtres, fiches pratiques avec KPI et sources, favoris et exports CSV/ICS. Les dates à confirmer sont signalées ; les idées d’animation sont distinguées des événements externes.
+
 ## Portfolio — projets indépendants
 
 | Projet | Application | Code source |
